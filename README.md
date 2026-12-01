@@ -3,16 +3,6 @@
 I'm a full-stack developer with a strong front-end focus and around 5 years of experience.  
 I enjoy building clean, useful, and creative digital products with React, Next.js, TypeScript, and modern UI tools. ✨
 
-## 🚀 Projects
-
-### 🚗 Autoshkolla - 🌍 [Live](https://autoshkolla-frontend.pages.dev/)
-
-A learning test app for students to practice and learn road signs in a simple, interactive way.
-
-### 🦩 Flamingo Map - 🌍 [Live](https://flamingomap.org/)
-
-A albania protest/event map built to help people discover and follow civic actions around the world/albania.
-
 ## 🛠️ Technologies
 
 ![JavaScript](https://img.shields.io/badge/-JavaScript-000?&logo=JavaScript)
